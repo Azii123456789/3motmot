@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#210b12">
+  <meta name="description" content="A six-chapter love letter for our third monthsary.">
+  <title>Three Months, Still You.</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="media-manifest.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="voice-audio.js" defer></script>
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true" id="petals"></div>
+  <header class="masthead">
+    <button class="wordmark" type="button" data-go="0" aria-label="Three Months, Still You, opening"><span aria-hidden="true">♥</span> Still You<span class="wordmark-period">.</span></button>
+    <div class="sound">
+      <button id="music-toggle" type="button" class="quiet" aria-label="Play background music" title="MATÉO — Lalim"><span aria-hidden="true">♫</span> <span id="music-label">Play music</span></button>
+      <button id="mute-toggle" type="button" class="quiet" aria-pressed="false">Mute</button>
+      <audio id="music" preload="none" loop>
+        <source src="assets/music/MAT%C3%89O%20-%20Lalim%20%28Official%20Lyric%20Video%20with%20Chords%29.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </header>
+  <audio id="voice-recording" preload="metadata" hidden>
+    <source src="assets/voice/reccord.mp3" type="audio/mpeg">
+  </audio>
+  <main id="experience">
+    <section class="chapter opening is-current" id="opening" aria-labelledby="opening-title">
+      <div class="opening-copy">
+        <p class="eyebrow">Happy 3rd Monthsary, My Baby.</p>
+        <h1 id="opening-title" tabindex="-1">Three months <br><em>na tayo baby ko</em></h1>
+        <button class="primary" type="button" id="open-heart"><span aria-hidden="true">♡</span> open mo dali</button>
+      </div>
+      <div class="envelope-scene" aria-hidden="true">
+        <div class="orbit"></div>
+        <div class="envelope">
+          <div class="envelope-back"></div>
+          <div class="envelope-note"><div>For my favorite person</div><span>♥</span></div>
+          <div class="envelope-pocket"></div>
+          <div class="envelope-flap"></div>
+          <div class="wax"><span>♥</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="chapter inner" id="story" aria-labelledby="story-title" hidden>
+      <header class="chapter-heading"><p class="eyebrow">Our Love Story</p><h2 id="story-title" tabindex="-1">The months that made us.</h2><p>Turn each card to read a little note from me.</p></header>
+      <div id="story-cards" class="story-grid"></div>
+      <div id="story-photos" class="story-photos" aria-label="A few memories from the album" hidden></div>
+    </section>
+    <section class="chapter inner" id="memories" aria-labelledby="memories-title" hidden>
+      <header class="chapter-heading"><p class="eyebrow">Our Precious Memories</p><h2 id="memories-title" tabindex="-1">The moments we keep.</h2></header>
+      <div class="album-actions" id="album-actions" hidden>
+        <p id="photo-total"></p>
+        <button class="primary" type="button" id="start-slideshow">Play slideshow</button>
+      </div>
+      <div id="photo-grid" class="photo-grid"></div>
+    </section>
+    <section class="chapter inner" id="movie" aria-labelledby="movie-title" hidden>
+      <header class="chapter-heading"><p class="eyebrow">Our Little Movie</p><h2 id="movie-title" tabindex="-1">Rb Gods</h2></header>
+      <div class="cinema">
+        <div class="screen"><video id="movie-player" controls playsinline muted preload="metadata" hidden></video><div id="movie-empty" class="empty-screen"><span aria-hidden="true">▷</span><p>A little room for our favorite films.</p></div></div>
+        <div id="movie-choices" class="movie-choices" aria-label="Choose a video" hidden></div>
+        <p id="movie-note" class="movie-note" hidden></p>
+      </div>
+    </section>
+    <section class="chapter inner letter-chapter" id="letter" aria-labelledby="letter-title" hidden>
+      <header class="chapter-heading"><p class="eyebrow">A Letter From My Heart</p><h2 id="letter-title" tabindex="-1">For you, in my own words.</h2></header>
+      <article id="love-letter" class="paper" aria-label="Love letter"></article>
+    </section>
+    <section class="chapter inner final-chapter" id="surprise" aria-labelledby="surprise-title" hidden>
+      <header class="chapter-heading"><p class="eyebrow">One Last Thing</p><h2 id="surprise-title" tabindex="-1">See you soon, baby.</h2></header>
+      <div id="voice-reveal" hidden>
+        <p id="voice-typewriter" aria-hidden="true"></p>
+        <p id="voice-announcement" class="visually-hidden" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+  <footer class="chapter-bar" aria-label="Chapter navigation">
+    <button class="secondary step" type="button" id="previous">Previous</button>
+    <div class="chapter-progress"><div id="chapter-dots" class="chapter-dots"></div><output id="chapter-count" aria-live="polite"></output></div>
+    <button class="secondary step" type="button" id="next">Next chapter</button>
+  </footer>
+  <dialog class="lightbox" id="lightbox" aria-labelledby="photo-caption">
+    <button class="quiet close-photo" type="button" id="close-photo" aria-label="Close photo">×</button>
+    <figure><img id="full-photo" alt=""><figcaption id="photo-caption"></figcaption></figure>
+    <div class="photo-controls"><button class="secondary" type="button" id="previous-photo">Previous photo</button><button class="secondary" type="button" id="toggle-slideshow">Play slideshow</button><button class="secondary" type="button" id="next-photo">Next photo</button></div>
+  </dialog>
+  <noscript>This love letter needs JavaScript to turn the pages.</noscript>
+</body>
+</html>
